@@ -134,7 +134,7 @@ export class Engine {
 
   /** Swaps in the recordings of public/assets/sfx, at the loudness of the synthesised versions. Without them the synthesis simply stays. */
   async record() {
-    const base = `${import.meta.env.BASE_URL}assets/sfx/`, files: string[] = await fetch(base + 'index.json').then((r) => (r.ok && r.headers.get('content-type')?.includes('json') ? r.json() : [])).catch(() => []), got = new Map<string, AudioBuffer[]>();
+    const base = `${import.meta.env.BASE_URL}assets/sfx/`, files: string[] = import.meta.env.SFX, got = new Map<string, AudioBuffer[]>();
     await Promise.all(files.map(async (f) => {
       try {
         const name = f.replace(/(-\d+)?\.mp3$/, ''), old = this.spins.find((x) => x.name === name), ref = old ? this.loops.get(name) : spec(name) && this.variants(name)[0]; if (!ref) return;
