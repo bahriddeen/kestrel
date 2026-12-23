@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+.DS_Store
+# Local secrets written by `elevenlabs onboard`
+/.env
+__pycache__/
+# ElevenLabs does not allow sharing its sound effects as separate files; `npm run sounds` makes them
+public/assets/sfx/

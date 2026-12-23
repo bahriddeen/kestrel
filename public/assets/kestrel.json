@@ -1,0 +1,4216 @@
+{
+"joints": {
+"pelvis": {
+"parent": null,
+"pos": [
+0.0,
+1.05,
+0.0
+]
+},
+"spine1": {
+"parent": "pelvis",
+"pos": [
+0.0,
+1.15,
+-0.01
+]
+},
+"spine2": {
+"parent": "spine1",
+"pos": [
+0.0,
+1.32,
+-0.01
+]
+},
+"neck": {
+"parent": "spine2",
+"pos": [
+0.0,
+1.635,
+-0.018
+]
+},
+"head": {
+"parent": "neck",
+"pos": [
+0.0,
+1.72,
+-0.005
+]
+},
+"clavicle": {
+"parent": "spine2",
+"pos": [
+0.07,
+1.53,
+-0.015
+]
+},
+"shoulder": {
+"parent": "clavicle",
+"pos": [
+0.252,
+1.525,
+-0.018
+]
+},
+"upperarm": {
+"parent": "clavicle",
+"pos": [
+0.252,
+1.525,
+-0.018
+]
+},
+"forearm": {
+"parent": "upperarm",
+"pos": [
+0.252,
+1.225,
+-0.018
+]
+},
+"hand": {
+"parent": "forearm",
+"pos": [
+0.252,
+0.95,
+-0.018
+]
+},
+"thigh": {
+"parent": "pelvis",
+"pos": [
+0.112,
+1.0,
+0.0
+]
+},
+"shin": {
+"parent": "thigh",
+"pos": [
+0.112,
+0.555,
+0.0
+]
+},
+"foot": {
+"parent": "shin",
+"pos": [
+0.112,
+0.11,
+0.0
+]
+},
+"toe": {
+"parent": "foot",
+"pos": [
+0.112,
+0.035,
+0.115
+]
+},
+"vane1": {
+"parent": "spine2",
+"pos": [
+0.062,
+1.5,
+-0.205
+]
+},
+"vane2": {
+"parent": "spine2",
+"pos": [
+0.062,
+1.485,
+-0.222
+]
+},
+"vane3": {
+"parent": "spine2",
+"pos": [
+0.062,
+1.47,
+-0.239
+]
+},
+"fin1": {
+"parent": "forearm",
+"pos": [
+0.31,
+1.17,
+-0.03
+]
+},
+"fin2": {
+"parent": "forearm",
+"pos": [
+0.314,
+1.155,
+-0.045
+]
+},
+"flapO": {
+"parent": "shin",
+"pos": [
+0.168,
+0.455,
+-0.05
+]
+},
+"flapI": {
+"parent": "shin",
+"pos": [
+0.056,
+0.455,
+-0.05
+]
+},
+"index1": {
+"parent": "hand",
+"pos": [
+0.252,
+0.852,
+0.0155
+]
+},
+"index2": {
+"parent": "index1",
+"pos": [
+0.252,
+0.809,
+0.0155
+]
+},
+"index3": {
+"parent": "index2",
+"pos": [
+0.252,
+0.781,
+0.0155
+]
+},
+"middle1": {
+"parent": "hand",
+"pos": [
+0.252,
+0.849,
+-0.0068
+]
+},
+"middle2": {
+"parent": "middle1",
+"pos": [
+0.252,
+0.802,
+-0.0068
+]
+},
+"middle3": {
+"parent": "middle2",
+"pos": [
+0.252,
+0.771,
+-0.0068
+]
+},
+"ring1": {
+"parent": "hand",
+"pos": [
+0.252,
+0.852,
+-0.0292
+]
+},
+"ring2": {
+"parent": "ring1",
+"pos": [
+0.252,
+0.809,
+-0.0292
+]
+},
+"ring3": {
+"parent": "ring2",
+"pos": [
+0.252,
+0.78,
+-0.0292
+]
+},
+"pinky1": {
+"parent": "hand",
+"pos": [
+0.252,
+0.858,
+-0.0505
+]
+},
+"pinky2": {
+"parent": "pinky1",
+"pos": [
+0.252,
+0.824,
+-0.0505
+]
+},
+"pinky3": {
+"parent": "pinky2",
+"pos": [
+0.252,
+0.802,
+-0.0505
+]
+},
+"thumb1": {
+"parent": "hand",
+"pos": [
+0.24,
+0.918,
+0.025
+]
+},
+"thumb2": {
+"parent": "thumb1",
+"pos": [
+0.24,
+0.878,
+0.025
+]
+},
+"thumb3": {
+"parent": "thumb2",
+"pos": [
+0.24,
+0.848,
+0.025
+]
+}
+},
+"components": [
+{
+"id": "faceplate",
+"label": "Visor mask",
+"joint": "head",
+"layer": 0,
+"ex": [
+0,
+0.05,
+1
+],
+"seq": 96,
+"fn": "Beaked hood, sapphire visor and ceramic cheek guards on one carbon liner. Swings up on twin temple servos and seals at 1.4 bar.",
+"links": [
+"helmet_shell",
+"eye_L",
+"eye_R",
+"helmet_liner",
+"jaw"
+],
+"hinge": {
+"p": [
+0,
+0.105,
+-0.01
+],
+"axis": [
+1,
+0,
+0
+],
+"a": -72,
+"lift": [
+0,
+0.004,
+0.018
+]
+},
+"group": "head",
+"power": 22,
+"mass": 0.793,
+"mats": [
+"shade",
+"secondary",
+"carbon",
+"visor",
+"ceramic",
+"frame"
+],
+"tris": 16210,
+"sided": false,
+"center": [
+0.0,
+0.0446,
+0.1019
+],
+"size": [
+0.2026,
+0.2254,
+0.0905
+]
+},
+{
+"id": "helmet_shell",
+"label": "Helmet shell",
+"joint": "head",
+"layer": 0,
+"ex": [
+0,
+1,
+-0.25
+],
+"seq": 90,
+"fn": "Crown and temple shells in one bonded piece. Spreads impact load into the neck ring; the nape grille exhausts the helmet cooling loop.",
+"links": [
+"helmet_liner",
+"helmet_crest",
+"neck_bellows"
+],
+"hinge": null,
+"group": "head",
+"power": 0,
+"mass": 2.389,
+"mats": [
+"primary",
+"carbon",
+"frame",
+"rubber"
+],
+"tris": 22922,
+"sided": false,
+"center": [
+0.0,
+0.1145,
+-0.013
+],
+"size": [
+0.2218,
+0.2587,
+0.2559
+]
+},
+{
+"id": "helmet_crest",
+"label": "Crest antenna",
+"joint": "head",
+"layer": 0,
+"ex": [
+0,
+1,
+-0.6
+],
+"seq": 91,
+"fn": "Flush antenna blade along the crown: wideband data link and the primary air-data probe.",
+"links": [
+"helmet_shell",
+"helmet_liner"
+],
+"hinge": null,
+"group": "head",
+"power": 60,
+"mass": 0.151,
+"mats": [
+"secondary"
+],
+"tris": 4063,
+"sided": false,
+"center": [
+0.0,
+0.1681,
+-0.0381
+],
+"size": [
+0.0306,
+0.1631,
+0.2393
+]
+},
+{
+"id": "eye",
+"label": "Eye assembly",
+"joint": "head",
+"layer": 1,
+"ex": [
+0.35,
+0.1,
+1.1
+],
+"seq": 94,
+"fn": "Light-field strip behind the eye slit: visible, thermal and ranging sensors share one window.",
+"links": [
+"faceplate",
+"helmet_liner"
+],
+"hinge": {
+"p": [
+0,
+0.105,
+-0.01
+],
+"axis": [
+1,
+0,
+0
+],
+"a": -72,
+"lift": [
+0,
+0.004,
+0.018
+]
+},
+"group": "head",
+"power": 48,
+"mass": 0.02,
+"mats": [
+"eyes",
+"frame",
+"wireA",
+"wireB"
+],
+"tris": 2296,
+"sided": true,
+"center": [
+0.0558,
+0.0954,
+0.0686
+],
+"size": [
+0.0693,
+0.0762,
+0.1083
+]
+},
+{
+"id": "jaw",
+"label": "Jaw guard",
+"joint": "head",
+"layer": 0,
+"ex": [
+0,
+-0.75,
+0.8
+],
+"seq": 88,
+"fn": "Lower face guard with the air intake manifold, voice pickup and oxygen buffer line.",
+"links": [
+"helmet_shell",
+"faceplate",
+"neck_ring"
+],
+"hinge": null,
+"group": "head",
+"power": 12,
+"mass": 0.424,
+"mats": [
+"shade",
+"frame",
+"pad"
+],
+"tris": 8082,
+"sided": false,
+"center": [
+-0.0,
+-0.0247,
+0.0486
+],
+"size": [
+0.1996,
+0.1337,
+0.143
+]
+},
+{
+"id": "sensor_pod",
+"label": "Temple sensor pod",
+"joint": "head",
+"layer": 0,
+"ex": [
+1,
+0.1,
+-0.1
+],
+"seq": 93,
+"fn": "Side-looking radar tile and bone-conduction audio; also caps the faceplate hinge.",
+"links": [
+"helmet_shell",
+"faceplate",
+"helmet_liner"
+],
+"hinge": null,
+"group": "head",
+"power": 85,
+"mass": 0.071,
+"mats": [
+"primary",
+"secondary",
+"frame",
+"led"
+],
+"tris": 4134,
+"sided": true,
+"center": [
+0.1064,
+0.072,
+-0.0123
+],
+"size": [
+0.0112,
+0.053,
+0.053
+]
+},
+{
+"id": "helmet_liner",
+"label": "Helmet internal structure",
+"joint": "head",
+"layer": 3,
+"ex": [
+0,
+1.4,
+-0.1
+],
+"seq": 86,
+"fn": "Carbon inner cradle with viscoelastic pads, HUD projector pair, hinge actuators and the neural pickup harness.",
+"links": [
+"helmet_shell",
+"faceplate",
+"eye_L",
+"eye_R",
+"neck_bellows"
+],
+"hinge": null,
+"group": "head",
+"power": 140,
+"mass": 0.585,
+"mats": [
+"carbon",
+"pad",
+"frame",
+"lens",
+"accent",
+"led",
+"wireA",
+"wireB",
+"rubber",
+"chrome"
+],
+"tris": 21496,
+"sided": false,
+"center": [
+0.0,
+0.0928,
+-0.0102
+],
+"size": [
+0.1782,
+0.2163,
+0.2211
+]
+},
+{
+"id": "neck_bellows",
+"label": "Neck actuator column",
+"joint": "neck",
+"layer": 2,
+"ex": [
+0,
+1,
+-0.4
+],
+"seq": 80,
+"fn": "Flexible pressure sleeve with four linear actuators that carry the helmet mass so the pilot does not.",
+"links": [
+"neck_ring",
+"helmet_shell",
+"helmet_liner"
+],
+"hinge": null,
+"group": "torso",
+"power": 90,
+"mass": 0.977,
+"mats": [
+"rubber",
+"frame",
+"accent",
+"chrome",
+"wireB"
+],
+"tris": 11632,
+"sided": false,
+"center": [
+0.0,
+0.0232,
+0.004
+],
+"size": [
+0.1385,
+0.102,
+0.1465
+]
+},
+{
+"id": "neck_ring",
+"label": "Gorget ring",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0,
+1,
+0.35
+],
+"seq": 70,
+"fn": "Load ring that locks the helmet to the torso frame. Three sliding collars keep the throat covered as the head turns.",
+"links": [
+"helmet_shell",
+"jaw",
+"neck_bellows",
+"chest_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 18,
+"mass": 0.749,
+"mats": [
+"primary",
+"frame",
+"secondary",
+"rubber"
+],
+"tris": 22636,
+"sided": false,
+"center": [
+0.0,
+0.3024,
+0.0028
+],
+"size": [
+0.2661,
+0.1068,
+0.2561
+]
+},
+{
+"id": "chest",
+"label": "Pectoral plate",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0.55,
+0.1,
+1
+],
+"seq": 62,
+"fn": "Primary frontal armour. Opens outward on a side hinge for entry and for access to the energy core.",
+"links": [
+"sternum",
+"chest_frame",
+"core_housing",
+"pauldron"
+],
+"hinge": {
+"p": [
+0.178,
+1.46,
+0.045
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 88,
+"lift": [
+0.02,
+0,
+0.03
+]
+},
+"group": "torso",
+"power": 35,
+"mass": 1.644,
+"mats": [
+"primary",
+"frame",
+"secondary",
+"ceramic",
+"carbon"
+],
+"tris": 12224,
+"sided": true,
+"center": [
+0.117,
+0.1402,
+0.1106
+],
+"size": [
+0.188,
+0.2495,
+0.1549
+]
+},
+{
+"id": "underbust",
+"label": "Core intake grille",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0.35,
+-0.35,
+1
+],
+"seq": 60,
+"fn": "Lower chest shell. Its louvres feed ram air to the core heat exchanger.",
+"links": [
+"chest_frame",
+"core_housing",
+"abs_4"
+],
+"hinge": null,
+"group": "torso",
+"power": 22,
+"mass": 0.212,
+"mats": [
+"shade",
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 4524,
+"sided": true,
+"center": [
+0.0914,
+0.0108,
+0.1088
+],
+"size": [
+0.178,
+0.0967,
+0.1064
+]
+},
+{
+"id": "sternum",
+"label": "Sternum bridge",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0,
+0.1,
+1.25
+],
+"seq": 66,
+"fn": "Bridge that clamps both pectoral shells and frames the core window.",
+"links": [
+"chest_L",
+"chest_R",
+"core_housing"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.22,
+"mats": [
+"ceramic",
+"frame",
+"secondary"
+],
+"tris": 6086,
+"sided": false,
+"center": [
+0.0,
+0.1355,
+0.1581
+],
+"size": [
+0.0855,
+0.2322,
+0.0559
+]
+},
+{
+"id": "core_housing",
+"label": "Core containment frame",
+"joint": "spine2",
+"layer": 2,
+"ex": [
+0,
+0,
+1
+],
+"seq": 44,
+"fn": "Copper field coils and coolant couplings that hold the lattice core in suspension.",
+"links": [
+"core",
+"chest_frame",
+"sternum"
+],
+"hinge": null,
+"group": "torso",
+"power": 310,
+"mass": 0.454,
+"mats": [
+"frame",
+"accent",
+"copper",
+"rubber",
+"chrome"
+],
+"tris": 6880,
+"sided": false,
+"center": [
+0.0,
+0.128,
+0.1274
+],
+"size": [
+0.1764,
+0.16,
+0.0798
+]
+},
+{
+"id": "core",
+"label": "Lattice energy core",
+"joint": "spine2",
+"layer": 2,
+"ex": [
+0,
+0,
+1.9
+],
+"seq": 46,
+"fn": "Five stacked solid-state lattice cells. Stores 1,000 kWh and feeds every system on the suit.",
+"links": [
+"core_housing",
+"pack",
+"palm_thruster_L",
+"palm_thruster_R",
+"boot_thruster_L",
+"boot_thruster_R"
+],
+"hinge": null,
+"group": "torso",
+"power": 1200,
+"mass": 0.149,
+"mats": [
+"frame",
+"glow",
+"chrome",
+"coreglass",
+"accent"
+],
+"tris": 1700,
+"sided": false,
+"center": [
+0.0,
+0.128,
+0.1579
+],
+"size": [
+0.042,
+0.1302,
+0.0177
+]
+},
+{
+"id": "ribs",
+"label": "Lateral rib armour",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+1,
+0,
+0.1
+],
+"seq": 54,
+"fn": "Side impact armour with radiator slots for the chest coolant loop.",
+"links": [
+"chest_frame",
+"chest",
+"back_upper"
+],
+"hinge": {
+"p": [
+0.1,
+1.4,
+-0.115
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 34,
+"lift": [
+0.03,
+0,
+0
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.825,
+"mats": [
+"primary",
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 8562,
+"sided": true,
+"center": [
+0.1706,
+0.0669,
+-0.0131
+],
+"size": [
+0.0787,
+0.2608,
+0.2047
+]
+},
+{
+"id": "back_upper",
+"label": "Dorsal plate",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0.55,
+0.1,
+-1
+],
+"seq": 52,
+"fn": "Rear armour and hard point for the vector pack.",
+"links": [
+"chest_frame",
+"pack",
+"spine_guard",
+"ribs"
+],
+"hinge": {
+"p": [
+0.155,
+1.45,
+-0.075
+],
+"axis": [
+0,
+1,
+0
+],
+"a": -46,
+"lift": [
+0.02,
+0,
+-0.03
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.734,
+"mats": [
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 8499,
+"sided": true,
+"center": [
+0.0913,
+0.0963,
+-0.1202
+],
+"size": [
+0.179,
+0.3302,
+0.0889
+]
+},
+{
+"id": "collar",
+"label": "Trapezius plate",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0.7,
+1,
+0
+],
+"seq": 68,
+"fn": "Bridges chest and back over the shoulder yoke; carries the pauldron rail.",
+"links": [
+"chest",
+"back_upper",
+"pauldron",
+"neck_ring"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.416,
+"mats": [
+"primary",
+"secondary",
+"frame"
+],
+"tris": 4693,
+"sided": true,
+"center": [
+0.1358,
+0.2481,
+-0.0101
+],
+"size": [
+0.1391,
+0.0961,
+0.2386
+]
+},
+{
+"id": "chest_frame",
+"label": "Thoracic frame",
+"joint": "spine2",
+"layer": 3,
+"ex": [
+0,
+0.15,
+-0.15
+],
+"seq": 10,
+"fn": "Titanium rib cage: the structural heart of the exoskeleton. Distributes thrust and impact loads around the pilot.",
+"links": [
+"core_housing",
+"neck_ring",
+"pack",
+"shoulder_joint_L",
+"shoulder_joint_R",
+"abdomen_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 260,
+"mass": 5.619,
+"mats": [
+"titan",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"wireA",
+"copper",
+"secondary",
+"board",
+"led"
+],
+"tris": 61752,
+"sided": false,
+"center": [
+0.0,
+0.0882,
+0.011
+],
+"size": [
+0.396,
+0.3235,
+0.3053
+]
+},
+{
+"id": "pack",
+"label": "Vector pack",
+"joint": "spine2",
+"layer": 0,
+"ex": [
+0,
+0.2,
+-1.6
+],
+"seq": 50,
+"fn": "Spine-mounted power conditioner, heat exchanger and vane drive. Hosts the two dorsal thrusters.",
+"links": [
+"chest_frame",
+"core",
+"back_thruster_L",
+"back_thruster_R",
+"vane1_L",
+"vane1_R"
+],
+"hinge": null,
+"group": "torso",
+"power": 420,
+"mass": 2.763,
+"mats": [
+"primary",
+"frame",
+"glow",
+"heat",
+"secondary",
+"jet",
+"rubber"
+],
+"tris": 10916,
+"sided": false,
+"center": [
+-0.0,
+0.0812,
+-0.1383
+],
+"size": [
+0.15,
+0.3375,
+0.0895
+]
+},
+{
+"id": "back_thruster",
+"label": "Dorsal thruster",
+"joint": "spine2",
+"layer": 1,
+"ex": [
+0.35,
+-0.7,
+-1.3
+],
+"seq": 51,
+"fn": "Gimballed trim thruster. Balances pitching moment from the boot units and adds cruise thrust.",
+"links": [
+"pack",
+"core"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.379,
+"mats": [
+"nozzle",
+"jet",
+"frame",
+"accent",
+"heat",
+"rubber",
+"chrome",
+"wireB"
+],
+"tris": 8888,
+"sided": true,
+"center": [
+0.0525,
+-0.0247,
+-0.1797
+],
+"size": [
+0.0635,
+0.0889,
+0.0713
+]
+},
+{
+"id": "vane1",
+"label": "Stabiliser vane 1",
+"joint": "vane1",
+"layer": 0,
+"ex": [
+0.7,
+0.35,
+-0.9
+],
+"seq": 72,
+"fn": "Folding control surface. Deploys with airspeed to damp roll and yaw.",
+"links": [
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 15,
+"mass": 0.215,
+"mats": [
+"secondary",
+"frame"
+],
+"tris": 3707,
+"sided": true,
+"center": [
+0.0423,
+-0.1063,
+0.0574
+],
+"size": [
+0.091,
+0.3194,
+0.067
+]
+},
+{
+"id": "vane2",
+"label": "Stabiliser vane 2",
+"joint": "vane2",
+"layer": 0,
+"ex": [
+0.95,
+0.35,
+-1.2
+],
+"seq": 73,
+"fn": "Folding control surface. Deploys with airspeed to damp roll and yaw.",
+"links": [
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 15,
+"mass": 0.221,
+"mats": [
+"primary",
+"frame",
+"secondary"
+],
+"tris": 3149,
+"sided": true,
+"center": [
+0.0341,
+-0.082,
+0.0649
+],
+"size": [
+0.0765,
+0.2687,
+0.0578
+]
+},
+{
+"id": "vane3",
+"label": "Stabiliser vane 3",
+"joint": "vane3",
+"layer": 0,
+"ex": [
+1.2,
+0.35,
+-1.5
+],
+"seq": 74,
+"fn": "Folding control surface. Deploys with airspeed to damp roll and yaw.",
+"links": [
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 15,
+"mass": 0.16,
+"mats": [
+"primary",
+"frame",
+"secondary"
+],
+"tris": 2445,
+"sided": true,
+"center": [
+0.0263,
+-0.0596,
+0.0727
+],
+"size": [
+0.0632,
+0.2132,
+0.0472
+]
+},
+{
+"id": "abs_1",
+"label": "Abdominal lamella 1",
+"joint": "spine1",
+"layer": 0,
+"ex": [
+0,
+-0.25,
+1
+],
+"seq": 40,
+"fn": "Overlapping sliding plate. Four of them let the torso flex 34 degrees without opening a gap.",
+"links": [
+"abdomen_frame",
+"flank_L",
+"flank_R"
+],
+"hinge": {
+"p": [
+0,
+1.074,
+0.1
+],
+"axis": [
+1,
+0,
+0
+],
+"a": 18,
+"lift": [
+0,
+-0.01,
+0.07
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.135,
+"mats": [
+"shade",
+"frame",
+"ceramic",
+"carbon"
+],
+"tris": 2602,
+"sided": false,
+"center": [
+-0.0,
+-0.0491,
+0.104
+],
+"size": [
+0.1531,
+0.0646,
+0.0206
+]
+},
+{
+"id": "abs_2",
+"label": "Abdominal lamella 2",
+"joint": "spine1",
+"layer": 0,
+"ex": [
+0,
+-0.15,
+1
+],
+"seq": 41,
+"fn": "Overlapping sliding plate. Four of them let the torso flex 34 degrees without opening a gap.",
+"links": [
+"abdomen_frame",
+"flank_L",
+"flank_R"
+],
+"hinge": {
+"p": [
+0,
+1.126,
+0.1
+],
+"axis": [
+1,
+0,
+0
+],
+"a": 24,
+"lift": [
+0,
+-0.01,
+0.07
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.098,
+"mats": [
+"shade",
+"frame",
+"ceramic",
+"carbon"
+],
+"tris": 2736,
+"sided": false,
+"center": [
+-0.0,
+0.0027,
+0.1081
+],
+"size": [
+0.1658,
+0.0641,
+0.0241
+]
+},
+{
+"id": "abs_3",
+"label": "Abdominal lamella 3",
+"joint": "spine1",
+"layer": 0,
+"ex": [
+0,
+-0.04999999999999999,
+1
+],
+"seq": 42,
+"fn": "Overlapping sliding plate. Four of them let the torso flex 34 degrees without opening a gap.",
+"links": [
+"abdomen_frame",
+"flank_L",
+"flank_R"
+],
+"hinge": {
+"p": [
+0,
+1.178,
+0.1
+],
+"axis": [
+1,
+0,
+0
+],
+"a": 30,
+"lift": [
+0,
+-0.01,
+0.07
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.065,
+"mats": [
+"shade",
+"frame",
+"ceramic",
+"carbon"
+],
+"tris": 2866,
+"sided": false,
+"center": [
+0.0,
+0.0536,
+0.1157
+],
+"size": [
+0.1864,
+0.0644,
+0.0305
+]
+},
+{
+"id": "abs_4",
+"label": "Abdominal lamella 4",
+"joint": "spine1",
+"layer": 0,
+"ex": [
+0,
+0.050000000000000044,
+1
+],
+"seq": 43,
+"fn": "Overlapping sliding plate. Four of them let the torso flex 34 degrees without opening a gap.",
+"links": [
+"abdomen_frame",
+"flank_L",
+"flank_R"
+],
+"hinge": {
+"p": [
+0,
+1.23,
+0.1
+],
+"axis": [
+1,
+0,
+0
+],
+"a": 36,
+"lift": [
+0,
+-0.01,
+0.07
+]
+},
+"group": "torso",
+"power": 0,
+"mass": 0.195,
+"mats": [
+"shade",
+"frame",
+"ceramic",
+"carbon"
+],
+"tris": 3130,
+"sided": false,
+"center": [
+0.0,
+0.1043,
+0.1281
+],
+"size": [
+0.2161,
+0.0652,
+0.0392
+]
+},
+{
+"id": "flank",
+"label": "Flank lamellae",
+"joint": "spine1",
+"layer": 0,
+"ex": [
+1,
+-0.05,
+0.35
+],
+"seq": 39,
+"fn": "Side-bend armour, sliding over the waist actuators.",
+"links": [
+"abs_1",
+"abs_2",
+"abs_3",
+"abdomen_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.805,
+"mats": [
+"shade",
+"frame",
+"carbon",
+"primary"
+],
+"tris": 15589,
+"sided": true,
+"center": [
+0.0927,
+0.0209,
+-0.0007
+],
+"size": [
+0.1374,
+0.1965,
+0.231
+]
+},
+{
+"id": "abdomen_frame",
+"label": "Abdominal actuator ring",
+"joint": "spine1",
+"layer": 3,
+"ex": [
+0,
+-0.1,
+0
+],
+"seq": 12,
+"fn": "Six linear actuators around a flexible pressure sleeve. Replaces the core muscles under load.",
+"links": [
+"chest_frame",
+"pelvis_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 340,
+"mass": 6.579,
+"mats": [
+"rubber",
+"frame",
+"accent",
+"chrome",
+"wireB",
+"wireA",
+"copper"
+],
+"tris": 19912,
+"sided": false,
+"center": [
+0.0,
+0.0213,
+0.0152
+],
+"size": [
+0.2867,
+0.266,
+0.2183
+]
+},
+{
+"id": "vertebra_1",
+"label": "Spine segment 1",
+"joint": "spine1",
+"layer": 2,
+"ex": [
+0,
+-0.15,
+-1.15
+],
+"seq": 20,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.134,
+"mats": [
+"primary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"led"
+],
+"tris": 3898,
+"sided": false,
+"center": [
+-0.0,
+-0.0418,
+-0.119
+],
+"size": [
+0.07,
+0.0685,
+0.0284
+]
+},
+{
+"id": "vertebra_2",
+"label": "Spine segment 2",
+"joint": "spine1",
+"layer": 2,
+"ex": [
+0,
+-0.09,
+-1.15
+],
+"seq": 21,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.136,
+"mats": [
+"primary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"led"
+],
+"tris": 3898,
+"sided": false,
+"center": [
+-0.0,
+0.0072,
+-0.1135
+],
+"size": [
+0.07,
+0.0684,
+0.0284
+]
+},
+{
+"id": "vertebra_3",
+"label": "Spine segment 3",
+"joint": "spine1",
+"layer": 2,
+"ex": [
+0,
+-0.03,
+-1.15
+],
+"seq": 22,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.137,
+"mats": [
+"primary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"led"
+],
+"tris": 3898,
+"sided": false,
+"center": [
+-0.0,
+0.0562,
+-0.1128
+],
+"size": [
+0.07,
+0.0684,
+0.0284
+]
+},
+{
+"id": "vertebra_4",
+"label": "Spine segment 4",
+"joint": "spine2",
+"layer": 2,
+"ex": [
+0,
+0.03,
+-1.15
+],
+"seq": 23,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.134,
+"mats": [
+"primary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"led"
+],
+"tris": 3898,
+"sided": false,
+"center": [
+-0.0,
+-0.0648,
+-0.1159
+],
+"size": [
+0.07,
+0.0685,
+0.0284
+]
+},
+{
+"id": "vertebra_5",
+"label": "Spine segment 5",
+"joint": "spine2",
+"layer": 2,
+"ex": [
+0,
+0.09,
+-1.15
+],
+"seq": 24,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.136,
+"mats": [
+"primary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"led"
+],
+"tris": 3898,
+"sided": false,
+"center": [
+-0.0,
+-0.0158,
+-0.1226
+],
+"size": [
+0.07,
+0.0685,
+0.0284
+]
+},
+{
+"id": "vertebra_6",
+"label": "Spine segment 6",
+"joint": "spine2",
+"layer": 2,
+"ex": [
+0,
+0.15,
+-1.15
+],
+"seq": 25,
+"fn": "Articulated load-bearing vertebra with paired micro-actuators and a strain gauge.",
+"links": [
+"chest_frame",
+"pelvis_frame",
+"pack"
+],
+"hinge": null,
+"group": "torso",
+"power": 25,
+"mass": 0.123,
+"mats": [
+"primary",
+"frame",
+"led"
+],
+"tris": 770,
+"sided": false,
+"center": [
+-0.0,
+0.0195,
+-0.131
+],
+"size": [
+0.07,
+0.041,
+0.0284
+]
+},
+{
+"id": "belt",
+"label": "Load belt",
+"joint": "pelvis",
+"layer": 0,
+"ex": [
+0,
+0.05,
+1
+],
+"seq": 34,
+"fn": "Closes the suit at the waist and transfers torso load into the leg frames.",
+"links": [
+"pelvis_frame",
+"abs_1",
+"tasset_L",
+"tasset_R"
+],
+"hinge": null,
+"group": "torso",
+"power": 20,
+"mass": 0.707,
+"mats": [
+"shade",
+"secondary",
+"frame"
+],
+"tris": 11474,
+"sided": false,
+"center": [
+0.0,
+0.006,
+-0.0104
+],
+"size": [
+0.3356,
+0.0514,
+0.2645
+]
+},
+{
+"id": "pelvis_guard",
+"label": "Pelvic guard",
+"joint": "pelvis",
+"layer": 0,
+"ex": [
+0,
+-0.35,
+1
+],
+"seq": 32,
+"fn": "Keeled guard over the lower abdomen and femoral lines.",
+"links": [
+"belt",
+"pelvis_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.507,
+"mats": [
+"primary",
+"ceramic",
+"carbon",
+"frame"
+],
+"tris": 4462,
+"sided": false,
+"center": [
+0.0,
+-0.0931,
+0.0932
+],
+"size": [
+0.1886,
+0.1569,
+0.066
+]
+},
+{
+"id": "glute",
+"label": "Rear hip plate",
+"joint": "pelvis",
+"layer": 0,
+"ex": [
+0.45,
+-0.1,
+-1
+],
+"seq": 31,
+"fn": "Rear armour with seat actuator access.",
+"links": [
+"belt",
+"pelvis_frame"
+],
+"hinge": null,
+"group": "torso",
+"power": 0,
+"mass": 0.476,
+"mats": [
+"shade",
+"carbon",
+"frame"
+],
+"tris": 3177,
+"sided": true,
+"center": [
+0.0723,
+-0.0824,
+-0.1079
+],
+"size": [
+0.137,
+0.1418,
+0.0791
+]
+},
+{
+"id": "pelvis_frame",
+"label": "Pelvic frame",
+"joint": "pelvis",
+"layer": 3,
+"ex": [
+0,
+-0.2,
+0
+],
+"seq": 8,
+"fn": "Hip yoke with two 340 Nm rotary actuators; root of the leg load path.",
+"links": [
+"abdomen_frame",
+"femur_frame_L",
+"femur_frame_R",
+"belt"
+],
+"hinge": null,
+"group": "torso",
+"power": 380,
+"mass": 3.597,
+"mats": [
+"titan",
+"chrome",
+"frame",
+"accent",
+"rubber",
+"wireB"
+],
+"tris": 16568,
+"sided": false,
+"center": [
+0.0,
+-0.0352,
+-0.0109
+],
+"size": [
+0.316,
+0.0775,
+0.2296
+]
+},
+{
+"id": "tasset",
+"label": "Hip shield",
+"joint": "pelvis",
+"layer": 0,
+"ex": [
+1,
+-0.05,
+0
+],
+"seq": 36,
+"fn": "Floating hip shield that swings with the thigh to keep the joint covered.",
+"links": [
+"belt",
+"femur_frame",
+"thigh_outer"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 1.009,
+"mats": [
+"primary",
+"frame",
+"secondary",
+"carbon"
+],
+"tris": 6604,
+"sided": true,
+"center": [
+0.1653,
+-0.0888,
+-0.0106
+],
+"size": [
+0.1044,
+0.1586,
+0.2146
+]
+},
+{
+"id": "pauldron",
+"label": "Pauldron",
+"joint": "shoulder",
+"layer": 0,
+"ex": [
+1,
+0.75,
+0
+],
+"seq": 64,
+"fn": "A deltoid dome over two sliding lames, so the shoulder stays covered through its whole travel.",
+"links": [
+"shoulder_joint",
+"collar",
+"chest"
+],
+"hinge": null,
+"group": "arm",
+"power": 30,
+"mass": 2.567,
+"mats": [
+"primary",
+"frame",
+"carbon",
+"ceramic",
+"secondary",
+"shade"
+],
+"tris": 21702,
+"sided": true,
+"center": [
+0.0131,
+0.0251,
+-0.0015
+],
+"size": [
+0.2298,
+0.1785,
+0.2596
+]
+},
+{
+"id": "shoulder_joint",
+"label": "Shoulder gimbal",
+"joint": "upperarm",
+"layer": 2,
+"ex": [
+0.8,
+0.3,
+0
+],
+"seq": 14,
+"fn": "Three-axis spherical joint with integrated torque sensor. 280 Nm continuous.",
+"links": [
+"chest_frame",
+"humerus_frame",
+"pauldron"
+],
+"hinge": null,
+"group": "arm",
+"power": 210,
+"mass": 0.714,
+"mats": [
+"chrome",
+"frame",
+"accent",
+"titan",
+"rubber"
+],
+"tris": 10044,
+"sided": true,
+"center": [
+-0.0191,
+0.0076,
+0.0
+],
+"size": [
+0.1118,
+0.1419,
+0.149
+]
+},
+{
+"id": "arm_outer",
+"label": "Upper arm outer shell",
+"joint": "upperarm",
+"layer": 0,
+"ex": [
+1,
+0,
+0.1
+],
+"seq": 56,
+"fn": "Outer biceps armour with a passive radiator panel.",
+"links": [
+"humerus_frame",
+"pauldron"
+],
+"hinge": {
+"p": [
+0,
+-0.15,
+-0.066
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 66,
+"lift": [
+0.03,
+0,
+0
+]
+},
+"group": "arm",
+"power": 0,
+"mass": 0.619,
+"mats": [
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 7432,
+"sided": true,
+"center": [
+0.049,
+-0.1629,
+0.0042
+],
+"size": [
+0.0757,
+0.2169,
+0.1618
+]
+},
+{
+"id": "arm_inner",
+"label": "Upper arm inner shell",
+"joint": "upperarm",
+"layer": 0,
+"ex": [
+-0.9,
+0,
+-0.25
+],
+"seq": 55,
+"fn": "Inner shell, shaped to clear the rib armour.",
+"links": [
+"humerus_frame",
+"arm_outer"
+],
+"hinge": {
+"p": [
+0,
+-0.15,
+0.066
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 40,
+"lift": [
+-0.02,
+0,
+0
+]
+},
+"group": "arm",
+"power": 0,
+"mass": 0.684,
+"mats": [
+"shade",
+"frame",
+"carbon"
+],
+"tris": 5117,
+"sided": true,
+"center": [
+-0.0324,
+-0.1734,
+0.005
+],
+"size": [
+0.0928,
+0.1755,
+0.171
+]
+},
+{
+"id": "humerus_frame",
+"label": "Humerus actuator frame",
+"joint": "upperarm",
+"layer": 3,
+"ex": [
+0.25,
+0,
+-0.1
+],
+"seq": 15,
+"fn": "Load strut with biceps and triceps hydraulic actuators and the arm data bus.",
+"links": [
+"shoulder_joint",
+"elbow_joint"
+],
+"hinge": null,
+"group": "arm",
+"power": 190,
+"mass": 1.246,
+"mats": [
+"titan",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"wireA",
+"copper",
+"board",
+"led"
+],
+"tris": 9342,
+"sided": true,
+"center": [
+0.0005,
+-0.1467,
+0.0
+],
+"size": [
+0.077,
+0.2545,
+0.0934
+]
+},
+{
+"id": "elbow_joint",
+"label": "Elbow drive",
+"joint": "forearm",
+"layer": 2,
+"ex": [
+0.9,
+0,
+0
+],
+"seq": 16,
+"fn": "Harmonic-drive hinge, 190 Nm, with an absolute encoder.",
+"links": [
+"humerus_frame",
+"forearm_frame"
+],
+"hinge": null,
+"group": "arm",
+"power": 150,
+"mass": 0.779,
+"mats": [
+"frame",
+"accent",
+"rubber"
+],
+"tris": 11124,
+"sided": true,
+"center": [
+0.0,
+0.0,
+-0.001
+],
+"size": [
+0.12,
+0.1,
+0.0888
+]
+},
+{
+"id": "elbow_cap",
+"label": "Elbow guard",
+"joint": "forearm",
+"layer": 0,
+"ex": [
+0.1,
+0,
+-1
+],
+"seq": 57,
+"fn": "Guard that also stops hyperextension.",
+"links": [
+"elbow_joint"
+],
+"hinge": null,
+"group": "arm",
+"power": 0,
+"mass": 0.756,
+"mats": [
+"primary",
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 10413,
+"sided": true,
+"center": [
+-0.0,
+-0.0006,
+-0.019
+],
+"size": [
+0.1542,
+0.1308,
+0.1511
+]
+},
+{
+"id": "forearm_outer",
+"label": "Forearm outer shell",
+"joint": "forearm",
+"layer": 0,
+"ex": [
+1,
+0,
+0.15
+],
+"seq": 58,
+"fn": "Outer gauntlet with the wrist coolant exhaust and vane rail.",
+"links": [
+"forearm_frame",
+"fin1",
+"wrist"
+],
+"hinge": {
+"p": [
+0,
+-0.14,
+-0.062
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 70,
+"lift": [
+0.03,
+0,
+0
+]
+},
+"group": "arm",
+"power": 0,
+"mass": 1.576,
+"mats": [
+"shade",
+"frame",
+"secondary",
+"carbon",
+"primary",
+"ceramic"
+],
+"tris": 15893,
+"sided": true,
+"center": [
+0.0516,
+-0.1412,
+0.0013
+],
+"size": [
+0.0948,
+0.2484,
+0.1695
+]
+},
+{
+"id": "forearm_inner",
+"label": "Forearm inner shell",
+"joint": "forearm",
+"layer": 0,
+"ex": [
+-1,
+0,
+0.15
+],
+"seq": 57,
+"fn": "Inner gauntlet; houses the palm feed line and a status strip the pilot can read at a glance.",
+"links": [
+"forearm_frame",
+"wrist"
+],
+"hinge": {
+"p": [
+0,
+-0.14,
+0.062
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 48,
+"lift": [
+-0.02,
+0,
+0
+]
+},
+"group": "arm",
+"power": 0,
+"mass": 0.939,
+"mats": [
+"shade",
+"led",
+"primary",
+"secondary",
+"carbon",
+"frame"
+],
+"tris": 7078,
+"sided": true,
+"center": [
+-0.0351,
+-0.1446,
+-0.0007
+],
+"size": [
+0.0852,
+0.2374,
+0.1692
+]
+},
+{
+"id": "forearm_frame",
+"label": "Forearm actuator frame",
+"joint": "forearm",
+"layer": 3,
+"ex": [
+0.2,
+0,
+-0.1
+],
+"seq": 17,
+"fn": "Twin struts, grip hydraulics and the high-current line to the palm thruster.",
+"links": [
+"elbow_joint",
+"wrist",
+"palm_thruster"
+],
+"hinge": null,
+"group": "arm",
+"power": 170,
+"mass": 1.336,
+"mats": [
+"titan",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"copper",
+"wireA"
+],
+"tris": 7672,
+"sided": true,
+"center": [
+-0.0021,
+-0.1399,
+0.0063
+],
+"size": [
+0.0837,
+0.2475,
+0.0746
+]
+},
+{
+"id": "fin1",
+"label": "Forearm trim vane 1",
+"joint": "fin1",
+"layer": 0,
+"ex": [
+1.3,
+0,
+-0.8
+],
+"seq": 74,
+"fn": "Small aerodynamic trim surface. Opens with the roll command.",
+"links": [
+"forearm_outer"
+],
+"hinge": null,
+"group": "arm",
+"power": 8,
+"mass": 0.659,
+"mats": [
+"primary",
+"frame",
+"secondary"
+],
+"tris": 2040,
+"sided": true,
+"center": [
+-0.0182,
+-0.0914,
+-0.0605
+],
+"size": [
+0.0489,
+0.1496,
+0.0298
+]
+},
+{
+"id": "fin2",
+"label": "Forearm trim vane 2",
+"joint": "fin2",
+"layer": 0,
+"ex": [
+1.6,
+0,
+-0.8
+],
+"seq": 75,
+"fn": "Small aerodynamic trim surface. Opens with the roll command.",
+"links": [
+"forearm_outer"
+],
+"hinge": null,
+"group": "arm",
+"power": 8,
+"mass": 0.289,
+"mats": [
+"secondary",
+"frame"
+],
+"tris": 1622,
+"sided": true,
+"center": [
+-0.0182,
+-0.0737,
+-0.05
+],
+"size": [
+0.0434,
+0.1128,
+0.0267
+]
+},
+{
+"id": "wrist",
+"label": "Wrist coupling",
+"joint": "forearm",
+"layer": 2,
+"ex": [
+0.3,
+-0.8,
+0
+],
+"seq": 18,
+"fn": "Quick-release bayonet with three sliding cuffs and slip contacts for power and data.",
+"links": [
+"forearm_frame",
+"palm"
+],
+"hinge": null,
+"group": "arm",
+"power": 45,
+"mass": 0.354,
+"mats": [
+"secondary",
+"frame",
+"primary",
+"rubber"
+],
+"tris": 10200,
+"sided": true,
+"center": [
+0.0,
+-0.2882,
+0.0
+],
+"size": [
+0.1005,
+0.0522,
+0.1039
+]
+},
+{
+"id": "palm",
+"label": "Hand chassis",
+"joint": "hand",
+"layer": 1,
+"ex": [
+0.6,
+-0.35,
+0
+],
+"seq": 48,
+"fn": "Metacarpal block with four tendon drives, knuckle caps and the thumb gimbal.",
+"links": [
+"wrist",
+"palm_thruster",
+"index1",
+"middle1",
+"ring1",
+"pinky1",
+"thumb1"
+],
+"hinge": null,
+"group": "hand",
+"power": 60,
+"mass": 0.778,
+"mats": [
+"frame",
+"primary",
+"secondary",
+"carbon",
+"rubber"
+],
+"tris": 8166,
+"sided": true,
+"center": [
+0.0066,
+-0.0462,
+0.0004
+],
+"size": [
+0.0512,
+0.1136,
+0.1049
+]
+},
+{
+"id": "palm_thruster",
+"label": "Palm thruster",
+"joint": "hand",
+"layer": 1,
+"ex": [
+-1.2,
+-0.2,
+0
+],
+"seq": 49,
+"fn": "Vectored plasma jet, 2.1 kN. Balance and precision control in the hover.",
+"links": [
+"palm",
+"forearm_frame",
+"core"
+],
+"hinge": null,
+"group": "hand",
+"power": 0,
+"mass": 0.123,
+"mats": [
+"nozzle",
+"jet",
+"frame",
+"accent",
+"primary",
+"glow",
+"chrome"
+],
+"tris": 7796,
+"sided": true,
+"center": [
+-0.0199,
+-0.052,
+0.0
+],
+"size": [
+0.0212,
+0.065,
+0.0656
+]
+},
+{
+"id": "index1",
+"label": "Index finger, proximal segment",
+"joint": "index1",
+"layer": 1,
+"ex": [
+0.12,
+-0.8,
+0.7370000000000001
+],
+"seq": 76,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"palm"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.058,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 3206,
+"sided": true,
+"center": [
+0.0013,
+-0.0173,
+0.0
+],
+"size": [
+0.0254,
+0.0475,
+0.0276
+]
+},
+{
+"id": "index2",
+"label": "Index finger, middle segment",
+"joint": "index2",
+"layer": 1,
+"ex": [
+0.01999999999999999,
+-1.55,
+0.7370000000000001
+],
+"seq": 76,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"index1"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.037,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2816,
+"sided": true,
+"center": [
+0.0013,
+-0.0103,
+0.0
+],
+"size": [
+0.0242,
+0.0336,
+0.0265
+]
+},
+{
+"id": "index3",
+"label": "Index finger, distal segment",
+"joint": "index3",
+"layer": 1,
+"ex": [
+-0.08000000000000002,
+-2.3,
+0.7370000000000001
+],
+"seq": 76,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"index2"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.029,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2626,
+"sided": true,
+"center": [
+0.0014,
+-0.0097,
+0.0
+],
+"size": [
+0.0231,
+0.0325,
+0.0252
+]
+},
+{
+"id": "middle1",
+"label": "Middle finger, proximal segment",
+"joint": "middle1",
+"layer": 1,
+"ex": [
+0.12,
+-0.8,
+0.2464
+],
+"seq": 77,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"palm"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.063,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 3278,
+"sided": true,
+"center": [
+0.0013,
+-0.0192,
+0.0
+],
+"size": [
+0.0254,
+0.0515,
+0.0276
+]
+},
+{
+"id": "middle2",
+"label": "Middle finger, middle segment",
+"joint": "middle2",
+"layer": 1,
+"ex": [
+0.01999999999999999,
+-1.55,
+0.2464
+],
+"seq": 77,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"middle1"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.04,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2864,
+"sided": true,
+"center": [
+0.0013,
+-0.0117,
+0.0
+],
+"size": [
+0.0242,
+0.0364,
+0.0265
+]
+},
+{
+"id": "middle3",
+"label": "Middle finger, distal segment",
+"joint": "middle3",
+"layer": 1,
+"ex": [
+-0.08000000000000002,
+-2.3,
+0.2464
+],
+"seq": 77,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"middle2"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.03,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2662,
+"sided": true,
+"center": [
+0.0014,
+-0.0102,
+0.0
+],
+"size": [
+0.0231,
+0.0335,
+0.0252
+]
+},
+{
+"id": "ring1",
+"label": "Ring finger, proximal segment",
+"joint": "ring1",
+"layer": 1,
+"ex": [
+0.12,
+-0.8,
+-0.2464
+],
+"seq": 78,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"palm"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.058,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 3206,
+"sided": true,
+"center": [
+0.0013,
+-0.0173,
+0.0
+],
+"size": [
+0.0254,
+0.0475,
+0.0276
+]
+},
+{
+"id": "ring2",
+"label": "Ring finger, middle segment",
+"joint": "ring2",
+"layer": 1,
+"ex": [
+0.01999999999999999,
+-1.55,
+-0.2464
+],
+"seq": 78,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"ring1"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.038,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2820,
+"sided": true,
+"center": [
+0.0013,
+-0.0108,
+-0.0
+],
+"size": [
+0.0242,
+0.0346,
+0.0265
+]
+},
+{
+"id": "ring3",
+"label": "Ring finger, distal segment",
+"joint": "ring3",
+"layer": 1,
+"ex": [
+-0.08000000000000002,
+-2.3,
+-0.2464
+],
+"seq": 78,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"ring2"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.029,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2626,
+"sided": true,
+"center": [
+0.0014,
+-0.0097,
+0.0
+],
+"size": [
+0.0231,
+0.0325,
+0.0252
+]
+},
+{
+"id": "pinky1",
+"label": "Pinky finger, proximal segment",
+"joint": "pinky1",
+"layer": 1,
+"ex": [
+0.12,
+-0.8,
+-0.7150000000000001
+],
+"seq": 79,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"palm"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.041,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2932,
+"sided": true,
+"center": [
+0.0013,
+-0.0131,
+0.0
+],
+"size": [
+0.0238,
+0.0392,
+0.0261
+]
+},
+{
+"id": "pinky2",
+"label": "Pinky finger, middle segment",
+"joint": "pinky2",
+"layer": 1,
+"ex": [
+0.01999999999999999,
+-1.55,
+-0.7150000000000001
+],
+"seq": 79,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"pinky1"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.026,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2546,
+"sided": true,
+"center": [
+0.0013,
+-0.0075,
+0.0
+],
+"size": [
+0.0228,
+0.028,
+0.0251
+]
+},
+{
+"id": "pinky3",
+"label": "Pinky finger, distal segment",
+"joint": "pinky3",
+"layer": 1,
+"ex": [
+-0.08000000000000002,
+-2.3,
+-0.7150000000000001
+],
+"seq": 79,
+"fn": "Tendon-driven finger segment with a pressure-sensing pad.",
+"links": [
+"pinky2"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.024,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2462,
+"sided": true,
+"center": [
+0.0014,
+-0.0087,
+0.0
+],
+"size": [
+0.0218,
+0.0305,
+0.0239
+]
+},
+{
+"id": "thumb1",
+"label": "Thumb, metacarpal segment",
+"joint": "thumb1",
+"layer": 1,
+"ex": [
+-0.3,
+-0.4,
+1.1
+],
+"seq": 80,
+"fn": "Opposable thumb segment on a two-axis gimbal.",
+"links": [
+"palm"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.074,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 3352,
+"sided": true,
+"center": [
+0.0013,
+-0.0154,
+0.0
+],
+"size": [
+0.0287,
+0.0458,
+0.0309
+]
+},
+{
+"id": "thumb2",
+"label": "Thumb, proximal segment",
+"joint": "thumb2",
+"layer": 1,
+"ex": [
+-0.3,
+-1.1,
+1.4000000000000001
+],
+"seq": 80,
+"fn": "Opposable thumb segment on a two-axis gimbal.",
+"links": [
+"thumb1"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.049,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2950,
+"sided": true,
+"center": [
+0.0013,
+-0.0111,
+0.0
+],
+"size": [
+0.0265,
+0.0358,
+0.0287
+]
+},
+{
+"id": "thumb3",
+"label": "Thumb, distal segment",
+"joint": "thumb3",
+"layer": 1,
+"ex": [
+-0.3,
+-1.7999999999999998,
+1.7000000000000002
+],
+"seq": 80,
+"fn": "Opposable thumb segment on a two-axis gimbal.",
+"links": [
+"thumb2"
+],
+"hinge": null,
+"group": "hand",
+"power": 6,
+"mass": 0.041,
+"mats": [
+"frame",
+"primary",
+"rubber",
+"secondary"
+],
+"tris": 2844,
+"sided": true,
+"center": [
+0.0014,
+-0.0117,
+0.0
+],
+"size": [
+0.0251,
+0.0365,
+0.0271
+]
+},
+{
+"id": "thigh_front",
+"label": "Thigh front plate",
+"joint": "thigh",
+"layer": 0,
+"ex": [
+0.1,
+0,
+1
+],
+"seq": 28,
+"fn": "Main thigh armour over the quadriceps actuators.",
+"links": [
+"femur_frame",
+"thigh_outer",
+"knee_cap"
+],
+"hinge": {
+"p": [
+-0.07,
+-0.22,
+0.05
+],
+"axis": [
+0,
+1,
+0
+],
+"a": -58,
+"lift": [
+0,
+0,
+0.04
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 2.857,
+"mats": [
+"shade",
+"frame",
+"carbon",
+"primary",
+"secondary"
+],
+"tris": 21129,
+"sided": true,
+"center": [
+0.011,
+-0.2047,
+0.0882
+],
+"size": [
+0.1874,
+0.3789,
+0.0924
+]
+},
+{
+"id": "thigh_outer",
+"label": "Thigh outer plate",
+"joint": "thigh",
+"layer": 0,
+"ex": [
+1,
+0,
+0.05
+],
+"seq": 29,
+"fn": "Outer thigh armour with the primary leg radiator.",
+"links": [
+"femur_frame",
+"tasset"
+],
+"hinge": {
+"p": [
+0.05,
+-0.2,
+-0.07
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 62,
+"lift": [
+0.03,
+0,
+0
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 0.965,
+"mats": [
+"secondary",
+"frame",
+"carbon"
+],
+"tris": 10865,
+"sided": true,
+"center": [
+0.0804,
+-0.1933,
+-0.0291
+],
+"size": [
+0.0709,
+0.3725,
+0.1592
+]
+},
+{
+"id": "thigh_back",
+"label": "Thigh rear plate",
+"joint": "thigh",
+"layer": 0,
+"ex": [
+-0.45,
+0,
+-1
+],
+"seq": 27,
+"fn": "Rear and inner thigh shell with sliding seat relief.",
+"links": [
+"femur_frame",
+"thigh_front"
+],
+"hinge": {
+"p": [
+-0.03,
+-0.22,
+-0.09
+],
+"axis": [
+0,
+1,
+0
+],
+"a": -30,
+"lift": [
+-0.01,
+0,
+-0.04
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 1.695,
+"mats": [
+"shade",
+"frame",
+"carbon"
+],
+"tris": 8815,
+"sided": true,
+"center": [
+-0.0258,
+-0.2198,
+-0.0253
+],
+"size": [
+0.1544,
+0.3515,
+0.1933
+]
+},
+{
+"id": "femur_frame",
+"label": "Femur actuator frame",
+"joint": "thigh",
+"layer": 3,
+"ex": [
+0.2,
+0,
+-0.15
+],
+"seq": 5,
+"fn": "Primary leg strut with quadriceps and hamstring actuators, coolant accumulator and the boot feed line.",
+"links": [
+"pelvis_frame",
+"knee_joint",
+"boot_thruster"
+],
+"hinge": null,
+"group": "leg",
+"power": 420,
+"mass": 4.12,
+"mats": [
+"titan",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"secondary",
+"copper",
+"wireA",
+"board",
+"led"
+],
+"tris": 14632,
+"sided": true,
+"center": [
+0.0007,
+-0.2141,
+-0.0009
+],
+"size": [
+0.1197,
+0.4334,
+0.1283
+]
+},
+{
+"id": "knee_joint",
+"label": "Knee drive",
+"joint": "shin",
+"layer": 2,
+"ex": [
+0.95,
+0,
+0
+],
+"seq": 6,
+"fn": "Dual-motor hinge, 460 Nm, with landing-shock clutch.",
+"links": [
+"femur_frame",
+"tibia_frame"
+],
+"hinge": null,
+"group": "leg",
+"power": 280,
+"mass": 2.29,
+"mats": [
+"frame",
+"accent",
+"rubber",
+"primary",
+"secondary"
+],
+"tris": 23662,
+"sided": true,
+"center": [
+-0.0,
+-0.002,
+-0.0101
+],
+"size": [
+0.156,
+0.128,
+0.1351
+]
+},
+{
+"id": "knee_cap",
+"label": "Knee guard",
+"joint": "shin",
+"layer": 0,
+"ex": [
+0,
+0.1,
+1
+],
+"seq": 30,
+"fn": "Keeled guard rated for kneeling impacts at 9 m/s.",
+"links": [
+"knee_joint",
+"shin_front"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 0.837,
+"mats": [
+"primary",
+"ceramic",
+"carbon",
+"frame"
+],
+"tris": 4998,
+"sided": true,
+"center": [
+0.0,
+-0.0088,
+0.0686
+],
+"size": [
+0.1639,
+0.1639,
+0.0829
+]
+},
+{
+"id": "shin_front",
+"label": "Shin plate",
+"joint": "shin",
+"layer": 0,
+"ex": [
+0,
+0,
+1
+],
+"seq": 24,
+"fn": "Frontal shin armour with a crushable honeycomb core.",
+"links": [
+"tibia_frame",
+"knee_cap",
+"ankle"
+],
+"hinge": {
+"p": [
+0,
+-0.41,
+0.06
+],
+"axis": [
+1,
+0,
+0
+],
+"a": 34,
+"lift": [
+0,
+0,
+0.035
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 2.251,
+"mats": [
+"shade",
+"frame",
+"secondary",
+"carbon",
+"primary",
+"ceramic"
+],
+"tris": 20398,
+"sided": true,
+"center": [
+0.002,
+-0.2507,
+0.069
+],
+"size": [
+0.1463,
+0.3821,
+0.0678
+]
+},
+{
+"id": "calf_outer",
+"label": "Calf outer shell",
+"joint": "shin",
+"layer": 0,
+"ex": [
+1,
+0,
+-0.4
+],
+"seq": 23,
+"fn": "Rear shell half with the airbrake bay.",
+"links": [
+"tibia_frame",
+"flapO"
+],
+"hinge": {
+"p": [
+0.055,
+-0.2,
+0.02
+],
+"axis": [
+0,
+1,
+0
+],
+"a": -52,
+"lift": [
+0.03,
+0,
+-0.02
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 1.416,
+"mats": [
+"primary",
+"secondary",
+"carbon",
+"frame",
+"heat"
+],
+"tris": 9771,
+"sided": true,
+"center": [
+0.0451,
+-0.2341,
+-0.0335
+],
+"size": [
+0.0841,
+0.3768,
+0.1524
+]
+},
+{
+"id": "calf_inner",
+"label": "Calf inner shell",
+"joint": "shin",
+"layer": 0,
+"ex": [
+-1,
+0,
+-0.4
+],
+"seq": 22,
+"fn": "Inner rear shell half.",
+"links": [
+"tibia_frame",
+"flapI"
+],
+"hinge": {
+"p": [
+-0.055,
+-0.2,
+0.02
+],
+"axis": [
+0,
+1,
+0
+],
+"a": 52,
+"lift": [
+-0.03,
+0,
+-0.02
+]
+},
+"group": "leg",
+"power": 0,
+"mass": 1.374,
+"mats": [
+"primary",
+"secondary",
+"carbon",
+"frame",
+"heat"
+],
+"tris": 9096,
+"sided": true,
+"center": [
+-0.0447,
+-0.2342,
+-0.0334
+],
+"size": [
+0.0834,
+0.3767,
+0.1513
+]
+},
+{
+"id": "flapO",
+"label": "Calf airbrake, outer",
+"joint": "flapO",
+"layer": 0,
+"ex": [
+1.2,
+0,
+-1
+],
+"seq": 25,
+"fn": "Hinged stabilisation flap. Opens under braking and on approach.",
+"links": [
+"calf_outer",
+"calf_inner",
+"tibia_frame"
+],
+"hinge": null,
+"group": "leg",
+"power": 18,
+"mass": 0.265,
+"mats": [
+"primary",
+"secondary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB"
+],
+"tris": 3628,
+"sided": true,
+"center": [
+0.0195,
+-0.0732,
+0.0126
+],
+"size": [
+0.0233,
+0.134,
+0.0503
+]
+},
+{
+"id": "flapI",
+"label": "Calf airbrake, inner",
+"joint": "flapI",
+"layer": 0,
+"ex": [
+-1.2,
+0,
+-1
+],
+"seq": 25,
+"fn": "Hinged stabilisation flap. Opens under braking and on approach.",
+"links": [
+"calf_outer",
+"calf_inner",
+"tibia_frame"
+],
+"hinge": null,
+"group": "leg",
+"power": 18,
+"mass": 0.265,
+"mats": [
+"primary",
+"secondary",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB"
+],
+"tris": 3628,
+"sided": true,
+"center": [
+-0.0195,
+-0.0732,
+0.0126
+],
+"size": [
+0.0233,
+0.134,
+0.0503
+]
+},
+{
+"id": "tibia_frame",
+"label": "Tibia actuator frame",
+"joint": "shin",
+"layer": 3,
+"ex": [
+0.2,
+0,
+-0.15
+],
+"seq": 3,
+"fn": "Lower strut with ankle actuators, gyro canister and the thruster feed line.",
+"links": [
+"knee_joint",
+"ankle",
+"boot_thruster"
+],
+"hinge": null,
+"group": "leg",
+"power": 310,
+"mass": 3.299,
+"mats": [
+"titan",
+"frame",
+"accent",
+"rubber",
+"chrome",
+"wireB",
+"copper",
+"wireA"
+],
+"tris": 12712,
+"sided": true,
+"center": [
+-0.0042,
+-0.2202,
+-0.0092
+],
+"size": [
+0.1014,
+0.4425,
+0.1104
+]
+},
+{
+"id": "ankle",
+"label": "Ankle gimbal",
+"joint": "foot",
+"layer": 2,
+"ex": [
+0.5,
+0.5,
+0
+],
+"seq": 4,
+"fn": "Two-axis gimbal that vectors the boot thruster 22 degrees in any direction.",
+"links": [
+"tibia_frame",
+"boot_upper",
+"boot_thruster"
+],
+"hinge": null,
+"group": "leg",
+"power": 120,
+"mass": 1.315,
+"mats": [
+"rubber",
+"frame",
+"accent",
+"secondary",
+"chrome",
+"wireB"
+],
+"tris": 8840,
+"sided": true,
+"center": [
+0.0,
+0.0125,
+-0.003
+],
+"size": [
+0.131,
+0.0968,
+0.1293
+]
+},
+{
+"id": "boot_upper",
+"label": "Boot instep lamellae",
+"joint": "foot",
+"layer": 0,
+"ex": [
+0,
+1,
+0.55
+],
+"seq": 20,
+"fn": "Three overlapping instep plates; they let the boot flex while keeping the ankle sealed.",
+"links": [
+"ankle",
+"boot_sole"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 0.587,
+"mats": [
+"shade",
+"carbon",
+"frame",
+"secondary",
+"primary"
+],
+"tris": 9410,
+"sided": true,
+"center": [
+0.0,
+-0.0049,
+0.0592
+],
+"size": [
+0.1447,
+0.1231,
+0.1219
+]
+},
+{
+"id": "boot_heel",
+"label": "Heel counter",
+"joint": "foot",
+"layer": 0,
+"ex": [
+0,
+0.15,
+-1
+],
+"seq": 19,
+"fn": "Rigid heel cup with the rear docking spur.",
+"links": [
+"boot_sole",
+"ankle"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 0.752,
+"mats": [
+"shade",
+"frame",
+"carbon",
+"primary",
+"led"
+],
+"tris": 7514,
+"sided": true,
+"center": [
+0.0,
+-0.0189,
+-0.0682
+],
+"size": [
+0.1353,
+0.1284,
+0.1422
+]
+},
+{
+"id": "boot_toe",
+"label": "Toe cap",
+"joint": "toe",
+"layer": 0,
+"ex": [
+0,
+0.1,
+1.1
+],
+"seq": 18,
+"fn": "Articulated toe cap with grip edge.",
+"links": [
+"boot_sole"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 1.064,
+"mats": [
+"shade",
+"secondary",
+"carbon",
+"frame",
+"primary",
+"ceramic"
+],
+"tris": 8922,
+"sided": true,
+"center": [
+0.0,
+0.0225,
+0.055
+],
+"size": [
+0.1454,
+0.1014,
+0.1195
+]
+},
+{
+"id": "boot_sole",
+"label": "Sole plate",
+"joint": "foot",
+"layer": 1,
+"ex": [
+0,
+-1.3,
+0.1
+],
+"seq": 1,
+"fn": "Load spreader with energy-return tread and the thruster aperture.",
+"links": [
+"boot_thruster",
+"boot_heel",
+"boot_toe"
+],
+"hinge": null,
+"group": "leg",
+"power": 10,
+"mass": 1.63,
+"mats": [
+"frame",
+"rubber",
+"accent",
+"glow"
+],
+"tris": 3684,
+"sided": true,
+"center": [
+0.0,
+-0.0954,
+0.051
+],
+"size": [
+0.1233,
+0.0228,
+0.3291
+]
+},
+{
+"id": "boot_thruster",
+"label": "Boot thruster",
+"joint": "foot",
+"layer": 1,
+"ex": [
+0,
+-0.72,
+-0.1
+],
+"seq": 2,
+"fn": "Main lift engine, 6.2 kN per boot. Magnetised plasma accelerator with a regeneratively cooled bell.",
+"links": [
+"boot_sole",
+"tibia_frame",
+"ankle",
+"core"
+],
+"hinge": null,
+"group": "leg",
+"power": 0,
+"mass": 0.634,
+"mats": [
+"nozzle",
+"jet",
+"frame",
+"accent",
+"titan",
+"rubber",
+"chrome",
+"wireB",
+"copper"
+],
+"tris": 10908,
+"sided": true,
+"center": [
+0.0,
+-0.0633,
+-0.005
+],
+"size": [
+0.088,
+0.0914,
+0.088
+]
+},
+{
+"id": "boot_liner",
+"label": "Boot liner",
+"joint": "foot",
+"layer": 3,
+"ex": [
+0,
+0.55,
+-0.1
+],
+"seq": 0,
+"fn": "Padded inner boot with pressure mat: the balance controller reads the pilot through it.",
+"links": [
+"boot_sole",
+"ankle"
+],
+"hinge": null,
+"group": "leg",
+"power": 5,
+"mass": 0.077,
+"mats": [
+"pad",
+"wireA",
+"board"
+],
+"tris": 5146,
+"sided": true,
+"center": [
+0.0,
+-0.0317,
+0.0433
+],
+"size": [
+0.0919,
+0.0893,
+0.2658
+]
+}
+],
+"mass": 76.89
+}

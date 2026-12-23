@@ -1,0 +1,40 @@
+{
+  "name": "kestrel-armor-simulator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "KESTREL - an original, fully interactive powered-armor simulator",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "start": "node server/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "assets": "node tools/build-assets.mjs",
+    "test": "node --test \"tests/unit/*.test.mjs\"",
+    "test:e2e": "node tests/e2e/acceptance.mjs",
+    "sounds": "node tools/make-sounds.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@dimforge/rapier3d-compat": "^0.21.0",
+    "@elevenlabs/elevenlabs-js": "^2.85.0",
+    "@fontsource/b612": "^5.3.1",
+    "@fontsource/b612-mono": "^5.3.1",
+    "meshoptimizer": "^1.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
