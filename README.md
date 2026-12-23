@@ -6,7 +6,7 @@ The suit (KESTREL), the assistant (AEGIS), the laboratory and the city of Meridi
 
 ## Play
 
-**In the browser, nothing to install: [bahriddeen.github.io/kestrel](https://bahriddeen.github.io/kestrel/).** Use Chrome or Edge on a computer with a keyboard and mouse. The first visit downloads about 50 MB.
+**In the browser, nothing to install: [bahriddeen.github.io/kestrel](https://bahriddeen.github.io/kestrel/).** Use Chrome or Edge on a computer with a keyboard and mouse. The first visit downloads about 25 MB.
 
 ## Run it on your own computer
 

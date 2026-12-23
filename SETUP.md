@@ -9,7 +9,7 @@ The steps below put the game on your own computer, so it also works offline and 
 - [Node.js](https://nodejs.org), version 22.12 or newer. The "LTS" button on that page is the right one.
 - A recent [Chrome](https://www.google.com/chrome/) or Edge.
 
-A computer with a reasonable graphics chip helps. KESTREL was built and tested on a MacBook Pro with an M3 Pro. Windows and Linux should work but have not been tried yet.
+A computer with a reasonable graphics chip helps. KESTREL was built and tested on a MacBook Pro with an M3 Pro. It also installs and builds on Linux. Playing on Windows and Linux should work but has not been tried yet.
 
 ## 2. Get the game
 

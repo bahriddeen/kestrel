@@ -38,7 +38,7 @@ Figures are with dynamic resolution off unless noted. Cinematic never lowers its
 - AEGIS speaking through ElevenLabs inside the app. The key and service work (a test clip came back on 22 December 2026), but the app's own voice endpoint and its fallback were only tested against a stand-in.
 - The Claude connection with the real service (stand-in only).
 - A real microphone and a physical gamepad.
-- Windows, Linux, Safari, Firefox and slower computers.
+- Playing on Windows, Linux, Safari, Firefox and slower computers. Installing, unit tests and building pass on Linux.
 
 ## Known limits
 
@@ -47,7 +47,8 @@ Figures are with dynamic resolution off unless noted. Cinematic never lowers its
 - **Reflections** in glass are approximate. Trees simplify at 220 m and end near 2 km.
 - **City density** follows the quality chosen at start-up; restart after changing it.
 - **WebGPU** is not used; the renderer is WebGL2.
-- **Models** are about 51 MB and not compressed. Fine locally, slow over the internet.
+- **Models** are about 51 MB. The web version sends them compressed, about 22 MB on the first visit.
+- **Web version** has no Claude chat, no ElevenLabs voice and no recorded sounds; those need the version on your own computer. It needs a keyboard and mouse, so phones only get a note.
 - **Look:** detailed and physically lit, but real-time. It is not indistinguishable from film. From arm's length, faces and clothing of passers-by still look like a game.
 - **Moving cars and people** can show fine dotted edges, most of all when the computer is busy and dynamic resolution goes down.
 - **Moving limbs** are a little softer than the rest while running, because the picture step tracks the suit as one body.
