@@ -23,7 +23,8 @@ class Assistant {
     on('zone', (z) => { if (z === 'city' && S.suit.flying && !this.known.has('out')) { this.known.add('out'); this.say('Clear of the shaft. Hover is holding for you; G changes the flight mode.'); } }); void this.check();
   }
   /** Asks the local server whether an online model is configured. The browser never sees the key. */
-  async check() { try { const r = await fetch('/api/aegis/status'), j = r.ok && r.headers.get('content-type')?.includes('json') ? await r.json() : null; cloud.on = !!j?.voice; this.online = j ? { on: !!j.on, model: j.model ?? '', why: j.why ?? '' } : { on: false, model: '', why: 'The local server is not running.' }; } catch { this.online = { on: false, model: '', why: 'The local server is not reachable.' }; } emit('ui'); }
+  async check() { if (!/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) { this.online = { on: false, model: '', why: 'This is the web version. Download KESTREL to connect an AI service or an ElevenLabs voice.' }; emit('ui'); return; } // our server only ever runs on the player's own computer
+    try { const r = await fetch('/api/aegis/status'), j = r.ok && r.headers.get('content-type')?.includes('json') ? await r.json() : null; cloud.on = !!j?.voice; this.online = j ? { on: !!j.on, model: j.model ?? '', why: j.why ?? '' } : { on: false, model: '', why: 'The local server is not running.' }; } catch { this.online = { on: false, model: '', why: 'The local server is not reachable.' }; } emit('ui'); }
   private add(who: Line['who'], text: string, ok = true) { this.log.push({ who, text, ok }); if (this.log.length > 200) this.log.splice(0, 80); emit('ui'); }
   /** Speaks and captions one line. */
   say(text: string, urgent = false, record = true) { if (record) this.add('aegis', text); this.caption = { text, until: performance.now() + 1800 + text.length * 62, who: 'aegis' }; speak(text, urgent); emit('ui'); }

@@ -31,7 +31,7 @@ function App() {
 }
 function Start({ onEnter }: { onEnter: () => void }) {
   const { k, text, error } = state, ready = k >= 1; return <main className={`start${ready ? ' ready' : ''}`}><svg viewBox="0 0 60 100" aria-hidden="true"><path d="M30 3 53 50 30 97 7 50z" className="rim" /><path d="M30 3 53 50 30 97 7 50z" className="fill" pathLength={1} style={{ strokeDashoffset: 1 - Math.max(0, k) }} /><path d="M30 27 41 50 30 73 19 50z" className="heart" style={{ opacity: Math.max(0.12, k) }} /></svg>
-    <h1>KESTREL</h1>{error ? <div role="alert"><p>The simulator could not start: {error}</p><p className="note">It needs a current desktop browser with WebGL 2 and hardware graphics switched on. Chrome works best.</p></div> : ready ? <><button type="button" className="btn main big" autoFocus onClick={onEnter}>Enter the laboratory</button><p className="note">Sound is on. The mouse is captured while you play; <Key code="Escape" /> gives it back.</p></> : <p role="status">{text}</p>}</main>;
+    <h1>KESTREL</h1>{error ? <div role="alert"><p>The simulator could not start: {error}</p><p className="note">It needs a current desktop browser with WebGL 2 and hardware graphics switched on. Chrome works best.</p></div> : ready ? <>{!matchMedia('(any-pointer: fine)').matches && <p>KESTREL needs a keyboard and a mouse. Please open it on a computer.</p>}<button type="button" className="btn main big" autoFocus onClick={onEnter}>Enter the laboratory</button><p className="note">Sound is on. The mouse is captured while you play; <Key code="Escape" /> gives it back.</p></> : <p role="status">{text}</p>}</main>;
 }
 
 type Hint = [Action | Action[], string];

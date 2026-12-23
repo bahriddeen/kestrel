@@ -44,7 +44,8 @@ three 0.188 (WebGL2, reversed depth, `src/render/pipeline.ts`), Rapier 3D compat
 | `src/ui/*` | HUD canvas, React panels |
 | `src/core/actions.ts` | `act.*`, the one path every command takes |
 | `shared/tools.json` | commands AEGIS may run, shared by the parser and the online model |
-| `server/*` | local server: static files, Claude chat (`ai.mjs`), ElevenLabs speech (`voice.mjs`) |
+| `.github/workflows/pages.yml` | tests, builds and publishes the web version on every push to `main` |
+| `server/*` | local server, not part of the web version: static files, Claude chat (`ai.mjs`), ElevenLabs speech (`voice.mjs`) |
 
 ### Models
 `npm run assets` runs four Blender scripts in `assets/blender` and writes to `public/assets`. `kit.py` is shared by all, `street.py` by the last two.

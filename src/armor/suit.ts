@@ -56,7 +56,7 @@ export class Suit {
 
   async load(onProgress: (k: number) => void) {
     await MeshoptSimplifier.ready;
-    const [doc, gltf] = await Promise.all([fetch('/assets/kestrel.json').then((r) => r.json()), new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('/assets/kestrel.glb', (e) => onProgress(e.loaded / (e.total || 2e7)))]);
+    const [doc, gltf] = await Promise.all([fetch('assets/kestrel.json').then((r) => r.json()), new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync('assets/kestrel.glb', (e) => onProgress(e.loaded / (e.total || 2e7)))]);
     this.rig = new Rig(doc.joints); this.root.add(this.rig.root);
     const src: Record<string, THREE.Mesh[]> = {}; gltf.scene.updateMatrixWorld(true);
     gltf.scene.traverse((o) => { const m = o as THREE.Mesh; if (!m.isMesh) return; let n: THREE.Object3D = m; while (n.parent && n.parent !== gltf.scene) n = n.parent; (src[n.name] ??= []).push(m); });

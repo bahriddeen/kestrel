@@ -21,7 +21,7 @@ const DEF: Record<string, [THREE.MeshPhysicalMaterialParameters, string?, string
 export class Pilot {
   group = new THREE.Group(); mats: THREE.MeshPhysicalMaterial[] = []; private hood: THREE.Mesh[] = [];
   async load(rig: Rig) {
-    const g = await new GLTFLoader().loadAsync('/assets/pilot.glb');
+    const g = await new GLTFLoader().loadAsync('assets/pilot.glb');
     const names = Object.keys(rig.j).filter((n) => !/^(vane|fin|flap|shoulder)/.test(n)), P = (n: string) => rig.rest[n];
     // bone segments in rest pose; the skin follows whichever is nearest, blending across joints
     const segs: { b: number; a: THREE.Vector3; e: THREE.Vector3; s: number; arm: boolean }[] = []; const v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);

@@ -1,6 +1,8 @@
 # Set up and play KESTREL
 
-You need no account and no key. Everything runs on your own computer.
+**Just want to play?** Open [bahriddeen.github.io/kestrel](https://bahriddeen.github.io/kestrel/) in Chrome or Edge on a computer. Nothing to install.
+
+The steps below put the game on your own computer, so it also works offline and can use your own voice and AI keys. You need no account and no key to play.
 
 ## 1. Install two things
 

@@ -18,7 +18,7 @@ async function read(url: string) {
   for (const [k, m] of Object.entries(h)) { const g = (G[k] = new THREE.BufferGeometry()); for (const [a, [at, len, type, size]] of Object.entries(m)) { const t = new THREE.BufferAttribute(new KIND[type](b, 4 + n + at, len), size, a === 'normal' || a === 'aCol'); a === 'index' ? g.setIndex(t) : g.setAttribute(a, t); } }
 }
 /** Must finish before the city is built. */
-export const loadStreet = () => Promise.all([read('/assets/cars.bin'), read('/assets/people.bin')]);
+export const loadStreet = () => Promise.all([read('assets/cars.bin'), read('assets/people.bin')]);
 
 // ---------------------------------------------------------------- materials
 const V_INST = 'varying vec3 vI; attribute vec2 aX;', E_INST = '\n#ifdef USE_INSTANCING_COLOR\n vI = instanceColor;\n#else\n vI = vec3(1.);\n#endif\n';
